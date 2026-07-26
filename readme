@@ -1,0 +1,21 @@
+# Gold Price Prediction
+
+## Project Overview
+This project predicts the price of gold using Machine Learning.
+
+## Models Used
+- Linear Regression
+- Random Forest Regressor
+- Gradient Boosting Regressor
+
+## Technologies
+- Python
+- Scikit-learn
+- FastAPI
+- React
+- Vite
+
+## API Endpoints
+- GET /
+- GET /health
+- POST /predict
